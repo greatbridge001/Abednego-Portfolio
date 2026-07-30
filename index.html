@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Abednego Omurwa — Web Developer, Nairobi, Kenya</title>
-<meta name="description" content="Abednego Omurwa is a web developer in Nairobi, Kenya building school, business, e-commerce, portfolio and custom websites — with support that continues after launch."/>
+<title>Abednego Omurwa — Web Developer, Eldoret, Kenya</title>
+<meta name="description" content="Abednego Omurwa is a web developer based in Eldoret, Kenya, building school, business, e-commerce, portfolio and custom websites — available for hire anywhere in Kenya, with support that continues after launch."/>
 
 <!-- Fonts: Space Grotesk (display) + IBM Plex Sans (body) + IBM Plex Mono (data/labels) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -141,9 +141,16 @@
       radial-gradient(circle at 82% 8%, rgba(200,155,60,0.10), transparent 45%),
       radial-gradient(circle at 8% 90%, rgba(63,148,104,0.10), transparent 45%);
   }
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;}
-  .hero-content .eyebrow{margin-bottom:22px;}
-  .hero-name{font-size:clamp(2.3rem,4.6vw,3.4rem);line-height:1.1;margin-bottom:22px;}
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    grid-template-areas:"heading photo" "body photo";
+    column-gap:64px;row-gap:22px;align-items:center;
+  }
+  .hero-heading{grid-area:heading;}
+  .hero-body{grid-area:body;}
+  .hero-heading .eyebrow{margin-bottom:22px;}
+  .hero-name{font-size:clamp(2.3rem,4.6vw,3.4rem);line-height:1.1;margin-bottom:0;}
   .hero-name .accent{color:var(--gold);}
   .hero-tagline{color:var(--mid);font-size:1.08rem;max-width:530px;margin-bottom:34px;}
   .hero-buttons{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:44px;}
@@ -345,8 +352,22 @@
   @media (max-width:920px){
     .nav-links{display:none;}
     .burger{display:flex;}
-    .hero-grid{grid-template-columns:1fr;gap:48px;}
-    .hero-photo-wrap{max-width:360px;}
+    .hero-grid{
+      grid-template-columns:84px 1fr;
+      grid-template-areas:"photo heading" "body body";
+      column-gap:16px;row-gap:26px;align-items:center;
+    }
+    .hero-name{font-size:1.65rem;line-height:1.25;}
+    .hero-heading .eyebrow{margin-bottom:10px;font-size:10.5px;}
+    .hero-photo-wrap{width:84px;}
+    .hero-photo-frame{
+      width:84px;height:84px;padding:0;border-radius:50%;overflow:hidden;
+      border:2px solid var(--gold);background:var(--ink-2);
+    }
+    .hero-photo-frame img{
+      width:100%;height:100%;aspect-ratio:1/1;border-radius:50%;object-fit:cover;object-position:top center;
+    }
+    .photo-corner,.photo-tag{display:none;}
     .work-grid{grid-template-columns:1fr;}
     .why-list{grid-template-columns:1fr;}
     .why-item:nth-child(odd){border-right:none;padding-right:0;}
@@ -398,9 +419,20 @@
 <!-- ==================== HERO ==================== -->
 <section id="home" class="s-dark">
   <div class="max hero-grid">
-    <div class="hero-content fade-in">
-      <span class="eyebrow">Web developer — Nairobi, Kenya</span>
+    <div class="hero-heading fade-in">
+      <span class="eyebrow">Web developer — Eldoret, Kenya</span>
       <h1 class="hero-name">Hi, I'm Abednego Omurwa. I build websites that bring your <span class="accent">school or business online.</span></h1>
+    </div>
+
+    <div class="hero-photo-wrap fade-in">
+      <div class="hero-photo-frame">
+        <span class="photo-corner">ELDORET, KE</span>
+        <img src="assets/abednego.jpg" alt="Abednego Omurwa, web developer" width="600" height="750" loading="eager">
+        <div class="photo-tag"><span class="dot"></span> Available for new projects</div>
+      </div>
+    </div>
+
+    <div class="hero-body fade-in">
       <p class="hero-tagline">School websites, e-commerce stores, small and premium business websites, portfolios and custom sites — designed, built and supported personally by one developer, from your first idea to long after launch.</p>
       <div class="hero-buttons">
         <a href="#work" class="btn btn-line"><i class="fas fa-eye"></i>&nbsp;View My Work</a>
@@ -410,15 +442,7 @@
         <div class="stat"><span class="num">06</span><span class="lbl">Websites&nbsp;live</span></div>
         <div class="stat"><span class="num">Direct</span><span class="lbl">You&nbsp;work&nbsp;with&nbsp;me,&nbsp;not&nbsp;an&nbsp;agency</span></div>
         <div class="stat"><span class="num">Ongoing</span><span class="lbl">Support&nbsp;after&nbsp;launch</span></div>
-        <div class="stat"><span class="num">Nairobi</span><span class="lbl">In-person&nbsp;meetings&nbsp;available</span></div>
-      </div>
-    </div>
-
-    <div class="hero-photo-wrap fade-in">
-      <div class="hero-photo-frame">
-        <span class="photo-corner">EST. NAIROBI</span>
-        <img src="abedy.jpg" alt="Abednego Omurwa, web developer" width="600" height="750" loading="eager">
-        <div class="photo-tag"><span class="dot"></span> Available for new projects</div>
+        <div class="stat"><span class="num">Kenya-wide</span><span class="lbl">Available&nbsp;for&nbsp;hire&nbsp;anywhere</span></div>
       </div>
     </div>
   </div>
@@ -728,7 +752,7 @@
     <div class="fade-in">
       <span class="eyebrow">About</span>
       <h2 class="h2">A developer you work with directly — not an agency</h2>
-      <p>I'm Abednego Omurwa, a web developer based in Nairobi, Kenya. I work directly with schools, businesses and individuals to build websites that do real work — not just look good. From junior and senior school websites to business sites, online stores, portfolios and custom platforms, every project is designed, built and supported personally.</p>
+      <p>I'm Abednego Omurwa, a web developer based in Eldoret, Kenya, available for hire anywhere in the country. I work directly with schools, businesses and individuals to build websites that do real work — not just look good. From junior and senior school websites to business sites, online stores, portfolios and custom platforms, every project is designed, built and supported personally.</p>
       <p>A website is only useful if it keeps working after launch — so support doesn't stop once your site goes live. I stick around to fix issues, make updates, and expand your site with new features as your school or business grows.</p>
       <div class="hero-buttons" style="margin-top:8px;">
         <a href="#hire" class="btn btn-gold"><i class="fas fa-handshake"></i>&nbsp;Hire Me</a>
@@ -737,7 +761,7 @@
     <ul class="about-facts fade-in">
       <li>
         <i class="fas fa-location-dot"></i>
-        <div><strong>Based in Nairobi, Kenya</strong><span>Available for in-person meetings and remote work across the country</span></div>
+        <div><strong>Based in Eldoret, Kenya</strong><span>Available for hire and in-person meetings in any part of Kenya</span></div>
       </li>
       <li>
         <i class="fas fa-layer-group"></i>
@@ -783,7 +807,7 @@
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Do you meet in person?<i class="fas fa-plus"></i></div>
-        <div class="faq-a"><p>Yes — I'm based in Nairobi and happy to meet at your school or business to discuss your project. You can book a time below.</p></div>
+        <div class="faq-a"><p>Yes — I'm based in Eldoret but available across Kenya, and happy to meet at your school or business to discuss your project. You can book a time below.</p></div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Can you add online payments to my website?<i class="fas fa-plus"></i></div>
@@ -875,7 +899,7 @@
 <footer class="s-dark">
   <div class="max footer-inner">
     <a href="#home" class="logo">Abednego<span>.</span></a>
-    <div class="footer-copy">© 2026 Abednego Omurwa — Web Developer, Nairobi, Kenya</div>
+    <div class="footer-copy">© 2026 Abednego Omurwa — Web Developer, Eldoret, Kenya</div>
     <div class="footer-socials">
       <a href="#" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
       <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
