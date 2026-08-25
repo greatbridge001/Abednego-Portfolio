@@ -231,6 +231,27 @@
   .why-item h4{font-family:var(--font-d);font-size:1.02rem;margin-bottom:6px;}
   .why-item p{color:var(--ink-mid);font-size:.9rem;}
 
+  /* ================= SCHOOL DEMOS ================= */
+  .demo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+  .demo-card{background:var(--ink-2);padding:32px;display:flex;flex-direction:column;}
+  .demo-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:14px;}
+  .demo-card h3{font-size:1.12rem;margin-bottom:2px;}
+  .demo-loc{font-family:var(--font-m);font-size:11px;color:var(--dim);letter-spacing:.03em;}
+  .demo-badge{font-family:var(--font-m);font-size:10.5px;color:var(--gold);border:1px solid var(--line-2);padding:5px 10px;border-radius:2px;white-space:nowrap;flex-shrink:0;}
+  .demo-card p{color:var(--mid);font-size:.9rem;margin-bottom:20px;flex-grow:1;}
+  .demo-link{
+    font-family:var(--font-m);font-size:12.5px;color:var(--hi);
+    display:inline-flex;align-items:center;gap:8px;padding-top:2px;
+    width:fit-content;border-top:1px solid var(--line);padding-top:16px;width:100%;
+  }
+  .demo-link i{transition:transform .2s;font-size:11px;}
+  .demo-card:hover .demo-link i{transform:translateX(4px);}
+  .demo-link:hover{color:var(--gold);}
+  .demo-note{
+    font-family:var(--font-m);font-size:12px;color:var(--dim);
+    margin-top:22px;line-height:1.7;
+  }
+
   /* ================= APPROACH (paper) ================= */
   .approach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line-ink);margin-top:8px;}
   .approach-item{padding:32px 28px 32px 0;border-right:1px solid var(--line-ink);position:relative;}
@@ -369,6 +390,7 @@
     }
     .photo-corner,.photo-tag{display:none;}
     .work-grid{grid-template-columns:1fr;}
+    .demo-grid{grid-template-columns:1fr;}
     .why-list{grid-template-columns:1fr;}
     .why-item:nth-child(odd){border-right:none;padding-right:0;}
     .why-item:nth-child(even){padding-left:0;}
@@ -397,6 +419,7 @@
       <li><a href="#work">Work</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#why">Why a Website</a></li>
+      <li><a href="#demos">School Demos</a></li>
       <li><a href="#pricing">Pricing</a></li>
       <li><a href="#about">About</a></li>
     </ul>
@@ -411,6 +434,7 @@
   <a href="#work">View My Work</a>
   <a href="#services">Services</a>
   <a href="#why">Why a Website</a>
+  <a href="#demos">School Demos</a>
   <a href="#pricing">Pricing</a>
   <a href="#about">About</a>
   <a href="#hire">Hire Me</a>
@@ -626,7 +650,63 @@
         <i class="fas fa-seedling"></i>
         <div><h4>It grows with you</h4><p>Every site I build is structured so new pages, features or an online store can be added later — you're never starting over.</p></div>
       </div>
+      <div class="why-item">
+        <i class="fas fa-user-graduate"></i>
+        <div><h4>It wins admissions before a parent even visits</h4><p>Parents shortlist and compare schools online before they call or come in. A clear, well-presented website — fees, curriculum, gallery, staff — often decides which schools make the shortlist and which don't.</p></div>
+      </div>
+      <div class="why-item">
+        <i class="fas fa-bullhorn"></i>
+        <div><h4>It keeps parents informed instantly</h4><p>Calendar changes, closures, exam dates, new intake announcements — a website lets a school post updates once and have every parent see them, instead of chasing people on WhatsApp groups.</p></div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- ==================== SCHOOL WEBSITE DEMOS ==================== -->
+<section id="demos" class="s-dark sec">
+  <div class="max">
+    <div class="head-row fade-in">
+      <div>
+        <span class="eyebrow">See it in action</span>
+        <h2 class="h2">Compare real school website examples</h2>
+        <p class="lead">Not sure what a good school website looks like? Here are a few live junior and senior school sites in Kenya — browse them, compare how they present admissions, fees and programmes, and use that to decide what you want for your own school.</p>
+      </div>
+    </div>
+    <div class="demo-grid fade-in">
+      <div class="demo-card">
+        <div class="demo-top">
+          <div><h3>Timiza Preparatory &amp; Junior Secondary School</h3><span class="demo-loc">Kisii, Kenya</span></div>
+          <span class="demo-badge">Junior School</span>
+        </div>
+        <p>A straightforward junior school site covering Playgroup through Junior Secondary — a good reference for a clean, simple site on the smaller end of the Junior School package.</p>
+        <a href="https://www.timizaschools.sc.ke" target="_blank" rel="noopener" class="demo-link">Visit timizaschools.sc.ke <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <div class="demo-card">
+        <div class="demo-top">
+          <div><h3>Elview Centre School</h3><span class="demo-loc">Eldoret, Kenya</span></div>
+          <span class="demo-badge">Junior School</span>
+        </div>
+        <p>A local Eldoret example covering mainstream and special needs programmes — useful if you want a site close to home to compare against.</p>
+        <a href="https://elviewcentre.sc.ke" target="_blank" rel="noopener" class="demo-link">Visit elviewcentre.sc.ke <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <div class="demo-card">
+        <div class="demo-top">
+          <div><h3>Makini School</h3><span class="demo-loc">Nairobi &amp; Kisumu, Kenya</span></div>
+          <span class="demo-badge">Senior School</span>
+        </div>
+        <p>A larger, multi-campus private school site with CBC and Cambridge programmes, fee structures and campus-by-campus admissions — a good reference for a fuller Senior School build.</p>
+        <a href="https://www.makinischool.ac.ke" target="_blank" rel="noopener" class="demo-link">Visit makinischool.ac.ke <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+      <div class="demo-card">
+        <div class="demo-top">
+          <div><h3>Nova Pioneer Kenya</h3><span class="demo-loc">Tatu City, Athi River &amp; Eldoret</span></div>
+          <span class="demo-badge">Senior School</span>
+        </div>
+        <p>A polished, multi-campus school network site — worth a look for how a bigger institution structures programmes, admissions and campus information.</p>
+        <a href="https://www.novapioneer.com/kenya/" target="_blank" rel="noopener" class="demo-link">Visit novapioneer.com/kenya <i class="fas fa-arrow-up-right-from-square"></i></a>
+      </div>
+    </div>
+    <p class="demo-note">These are existing school websites shown as examples only — not built by me — to help you compare styles and decide what fits your school. Whatever you like from any of them, I can build a site shaped around your own school's needs and budget. See the <a href="#work" style="color:var(--gold);">School Website</a> project below for one I built myself, or head straight to <a href="#pricing" style="color:var(--gold);">pricing</a>.</p>
   </div>
 </section>
 
