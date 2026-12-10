@@ -408,6 +408,18 @@
     *{animation:none !important;transition:none !important;}
   }
 </style>
+<style>
+#home{position:relative;overflow:hidden}#home>.max{position:relative;z-index:1}
+#fxStars{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tilt{transition:transform .2s;transform-style:preserve-3d;will-change:transform}
+#fxBar{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(0);z-index:9999}
+#fxSphere{position:relative;height:340px;margin:0 auto 32px;max-width:520px;touch-action:pan-y}
+#fxSphere span{position:absolute;left:50%;top:50%;white-space:nowrap;color:var(--hi);font:500 15px var(--font-m)}
+#fxTerm{background:var(--ink);color:var(--hi);border-radius:12px;padding:20px;margin-top:28px;font:14px/1.7 var(--font-m);box-shadow:0 24px 50px #0004}
+#fxTerm button{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:6px;padding:4px 12px;margin:10px 8px 0 0;cursor:pointer;font:inherit}
+.price-row{cursor:pointer}.price-row.picked{outline:2px solid var(--gold);background:var(--gold-soft)}
+#fxQuote{margin-top:20px}
+</style>
 </head>
 <body>
 
@@ -463,7 +475,7 @@
         <a href="#hire" class="btn btn-gold"><i class="fas fa-handshake"></i>&nbsp;Hire Me</a>
       </div>
       <div class="stat-strip">
-        <div class="stat"><span class="num">06</span><span class="lbl">Websites&nbsp;live</span></div>
+        <div class="stat"><span class="num">09</span><span class="lbl">Websites&nbsp;live</span></div>
         <div class="stat"><span class="num">Direct</span><span class="lbl">You&nbsp;work&nbsp;with&nbsp;me,&nbsp;not&nbsp;an&nbsp;agency</span></div>
         <div class="stat"><span class="num">Ongoing</span><span class="lbl">Support&nbsp;after&nbsp;launch</span></div>
         <div class="stat"><span class="num">Kenya-wide</span><span class="lbl">Available&nbsp;for&nbsp;hire&nbsp;anywhere</span></div>
@@ -492,11 +504,11 @@
           <span class="work-status"><span class="dot"></span> LIVE</span>
           <span class="work-cat">School website</span>
         </div>
-        <h3>Greatbridge Academy</h3>
-        <p>A full school website for a CBC-curriculum academy in Eldoret — admissions, programmes, fee structures, an academic calendar, a photo gallery and downloadable forms, built end to end from a blank page.</p>
+        <h3>Green Valley Academy</h3>
+        <p>A full school website for a CBC-curriculum academy in Kisii — admissions, programmes, fee structures, an academic calendar, a photo gallery and downloadable forms, built end to end from a blank page.</p>
         <div class="work-facts">10+ downloadable PDF forms &nbsp;·&nbsp; Full CBC curriculum breakdown &nbsp;·&nbsp; Online contact &amp; enquiry form</div>
         <div class="work-tags"><span>HTML/CSS/JS</span><span>Responsive</span></div>
-        <a href="https://greatbridge-jnr-academy.vercel.app" target="_blank" class="work-link">Visit greatbridge-jnr-academy.vercel.app <i class="fas fa-arrow-right"></i></a>
+        <a href="https://greenvalley-academy.vercel.app" target="_blank" class="work-link">Visit greenvalley-academy.vercel.app <i class="fas fa-arrow-right"></i></a>
       </div>
 
       <div class="work-card">
@@ -504,11 +516,11 @@
           <span class="work-status"><span class="dot"></span> LIVE</span>
           <span class="work-cat">Online course platform</span>
         </div>
-        <h3>University Computer Packages</h3>
+        <h3>Greatbridge Institute</h3>
         <p>A structured 7-module computer literacy course that gets incoming university students confident with Word, Excel, Access, email and campus digital systems — with a working referral system for staff.</p>
         <div class="work-facts">7 modules · 60+ lessons &nbsp;·&nbsp; Progress tracking &amp; completion certificates</div>
         <div class="work-tags"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>JWT</span></div>
-        <a href="https://university-computer-packages.vercel.app" target="_blank" class="work-link">Visit university-computer-packages.vercel.app <i class="fas fa-arrow-right"></i></a>
+        <a href="https://greatbridge-institute.vercel.app" target="_blank" class="work-link">Visit greatbridge-institute.vercel.app <i class="fas fa-arrow-right"></i></a>
       </div>
 
       <div class="work-card">
@@ -532,7 +544,7 @@
         <p>A daily companion app for Kenyan university students, pulling class timetables, GPA tracking, a budget tracker, funding updates and internship listings into one dashboard.</p>
         <div class="work-facts">Timetable, GPA &amp; budget tools &nbsp;·&nbsp; Daily updates &amp; reminders</div>
         <div class="work-tags"><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Vercel</span></div>
-        <a href="https://msomi-hub-254.vercel.app/" target="_blank" class="work-link">Visit msomi-hub-254.vercel.app <i class="fas fa-arrow-right"></i></a>
+        <a href="https://msomi254.vercel.app/" target="_blank" class="work-link">Visit msomi254.vercel.app <i class="fas fa-arrow-right"></i></a>
       </div>
 
       <div class="work-card">
@@ -544,7 +556,7 @@
         <p>A KCSE-grade-based course matching tool covering every KUCCPS and KMTC programme — shows exactly which diploma, certificate and artisan courses a student qualifies for, with cluster points and a downloadable report.</p>
         <div class="work-facts">120+ courses · 19 institutions &nbsp;·&nbsp; Cluster points &amp; downloadable report</div>
         <div class="work-tags"><span>JavaScript</span><span>Vercel</span></div>
-        <a href="https://diploma-certicate-course-finder.vercel.app/" target="_blank" class="work-link">Visit diploma-certicate-course-finder.vercel.app <i class="fas fa-arrow-right"></i></a>
+        <a href="https://kuccps-course-finder.vercel.app/" target="_blank" class="work-link">Visit kuccps-course-finder.vercel.app <i class="fas fa-arrow-right"></i></a>
       </div>
 
       <div class="work-card">
@@ -557,6 +569,22 @@
         <div class="work-facts">KUCCPS-aligned engine &nbsp;·&nbsp; University directory &amp; downloadable reports</div>
         <div class="work-tags"><span>JavaScript</span><span>Vercel</span></div>
         <a href="https://smartfuture254career.vercel.app" target="_blank" class="work-link">Visit smartfuture254career.vercel.app <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="work-card">
+        <div class="work-top"><span class="work-status"><span class="dot"></span> LIVE</span><span class="work-cat">Pharmacy website</span></div>
+        <h3>Hope Chemist</h3>
+        <p>A campus pharmacy website with medicine browsing, WhatsApp ordering, delivery details and appointment booking.</p>
+        <div class="work-tags"><span>WhatsApp ordering</span></div>
+        <a href="https://hopechemist.vercel.app" target="_blank" rel="noopener" class="work-link">Visit hopechemist.vercel.app <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="work-card">
+        <div class="work-top"><span class="work-status"><span class="dot"></span> LIVE</span><span class="work-cat">Salon website</span></div>
+        <h3>Luxe Kish Beauty Salon</h3>
+        <p>A black and gold website for a beauty salon, designed to present the business simply and elegantly.</p>
+        <div class="work-tags"><span>Responsive</span></div>
+        <a href="https://luxe-kish.vercel.app" target="_blank" rel="noopener" class="work-link">Visit luxe-kish.vercel.app <i class="fas fa-arrow-right"></i></a>
       </div>
 
       <div class="work-card">
@@ -1098,6 +1126,45 @@
     window.open(`mailto:abedy7334@gmail.com?subject=${subject}&body=${body}`, '_blank');
     document.getElementById('formSuccess').style.display = 'block';
   }
+</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.body.appendChild(Object.assign(document.createElement('div'),{id:'fxBar'}));
+addEventListener('scroll',()=>bar.style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`,{passive:true});
+// 3D tilt
+if(!calm&&matchMedia('(hover:hover)').matches)$$('.hero-photo-frame,.work-card').forEach(el=>{
+ el.classList.add('tilt');
+ el.onpointermove=e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateX(${-y*8}deg) rotateY(${x*10}deg)`};
+ el.onpointerleave=()=>el.style.transform='';
+});
+function loop(el,draw){let on=false,t=0;const f=()=>{if(!on)return;draw(t++);if(!calm)requestAnimationFrame(f)};
+ new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was)f()}).observe(el)}
+// hero starfield
+const c=document.createElement('canvas');c.id='fxStars';$('#home').prepend(c);const g=c.getContext('2d');
+const P=Array.from({length:innerWidth<700?70:160},()=>[Math.random()*2-1,Math.random()*2-1,Math.random()]);
+loop(c,()=>{if(c.width!==c.clientWidth||c.height!==c.clientHeight){c.width=c.clientWidth;c.height=c.clientHeight}
+ g.clearRect(0,0,c.width,c.height);g.fillStyle='#C89B3C';
+ P.forEach(p=>{p[2]-=.0015;if(p[2]<=.05)p[2]=1;const k=.5/p[2];g.globalAlpha=1-p[2];g.fillRect(c.width/2+p[0]*k*c.width/2,c.height/2+p[1]*k*c.height/2,2,2)})});
+// rotating tech sphere
+const grid=$('.stack-grid'),names=[...new Set($$('.stack-tags > *').map(e=>e.textContent.trim()))];
+if(grid&&names.length){const s=document.createElement('div');s.id='fxSphere';s.setAttribute('aria-hidden','true');grid.before(s);
+ const tags=names.map((n,i)=>{const el=s.appendChild(document.createElement('span'));el.textContent=n;const y=1-2*(i+.5)/names.length,r=Math.sqrt(1-y*y),a=i*2.4;return{el,x:r*Math.cos(a),y,z:r*Math.sin(a)}});
+ loop(s,t=>{const a=t*.005,R=Math.min(s.clientWidth*.38,160);tags.forEach(p=>{const x=p.x*Math.cos(a)-p.z*Math.sin(a),z=p.x*Math.sin(a)+p.z*Math.cos(a);p.el.style.transform=`translate(-50%,-50%) translate(${x*R}px,${p.y*R}px) scale(${.8+z*.25})`;p.el.style.opacity=.6+z*.4})})}
+// about terminal
+const h=$('#about .h2');if(h){const t=document.createElement('div');t.id='fxTerm';t.innerHTML='<div aria-live="polite"></div>';h.parentElement.append(t);
+ const out=t.firstChild,cmds={whoami:'Abednego Omurwa, web developer in Eldoret.',services:'School, business, e-commerce and portfolio websites.',hire:'WhatsApp me on +254 769 642 043.'};
+ let timer;const run=k=>{clearInterval(timer);const s='$ '+k+' — '+cmds[k];let i=0;timer=setInterval(()=>{out.textContent=s.slice(0,++i);if(i>=s.length)clearInterval(timer)},20)};
+ Object.keys(cmds).forEach(k=>{const b=t.appendChild(document.createElement('button'));b.type='button';b.textContent=k;b.onclick=()=>run(k)});run('whoami')}
+// quote builder
+const list=$('.price-list');if(list){const a=document.createElement('a');a.id='fxQuote';a.className='btn btn-gold';a.target='_blank';a.rel='noopener';list.after(a);
+ const rows=$$('.price-row'),update=()=>{const sel=rows.filter(r=>r.classList.contains('picked')).map(r=>r.querySelector('.price-name').textContent.trim()+' ('+r.querySelector('.price-amount').textContent.trim().replace(/\s+/g,' ')+')');
+  a.textContent=sel.length?`Request a quote on WhatsApp (${sel.length} selected)`:'Tap a package above, then ask for a quote';
+  a.href='https://wa.me/254769642043?text='+encodeURIComponent('Hi Abednego, I need a quote'+(sel.length?' for: '+sel.join(', '):''))};
+ rows.forEach(r=>{r.tabIndex=0;r.setAttribute('role','button');r.setAttribute('aria-pressed','false');
+  const flip=()=>{r.setAttribute('aria-pressed',r.classList.toggle('picked'));update()};r.onclick=flip;r.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}}});update()}
+})();
 </script>
 </body>
 </html>
